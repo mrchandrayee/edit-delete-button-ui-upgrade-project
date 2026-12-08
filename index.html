@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Edit / Delete Button UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>EDIT / DELETE BUTTON<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+
+<section class="demo">
+<h2>BASIC BUTTON UI</h2>
+<div class="panel basic-panel">
+  <div class="basic-actions">
+    <button class="basic-btn edit" data-action="Edit"><svg viewBox="0 0 24 24"><path d="m4 16.5-.8 4.3 4.3-.8L19 7.5 16.5 5 4 16.5Z"/><path d="m14.8 6.7 2.5 2.5"/></svg><span>Edit</span></button>
+    <button class="basic-btn delete" data-action="Delete"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13M10 11v5m4-5v5"/></svg><span>Delete</span></button>
+  </div>
+</div>
+</section>
+
+<section class="demo premium-demo">
+<h2>PREMIUM BUTTON UI</h2>
+<article class="panel premium-panel">
+  <div class="premium-actions">
+    <button class="gooey-btn edit" type="button" data-action="Edit">
+      <span class="gooey-liquid"></span>
+      <span class="gooey-icon"><svg viewBox="0 0 24 24"><path d="m4 16.5-.8 4.3 4.3-.8L19 7.5 16.5 5 4 16.5Z"/><path d="m14.8 6.7 2.5 2.5"/></svg></span>
+      <span class="gooey-label">Edit</span>
+    </button>
+    <button class="gooey-btn delete" type="button" data-action="Delete">
+      <span class="gooey-liquid"></span>
+      <span class="gooey-icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13M10 11v5m4-5v5"/></svg></span>
+      <span class="gooey-label">Delete</span>
+    </button>
+  </div>
+</article>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<section class="code-grid" aria-label="Readable code snippets from the video">
+<div class="code-window">
+<div class="window-head"><i></i><i></i><i></i><b>HTML</b></div>
+<pre><code>&lt;article class="panel premium-panel"&gt;
+  &lt;div class="premium-actions"&gt;
+    &lt;button class="gooey-btn edit" type="button"&gt;
+      &lt;span class="gooey-liquid"&gt;&lt;/span&gt;
+      &lt;span class="gooey-icon"&gt;&lt;/span&gt;
+      &lt;span class="gooey-label"&gt;Edit&lt;/span&gt;
+    &lt;/button&gt;
+    &lt;button class="gooey-btn delete" type="button"&gt;
+      &lt;span class="gooey-liquid"&gt;&lt;/span&gt;
+      &lt;span class="gooey-icon"&gt;&lt;/span&gt;
+      &lt;span class="gooey-label"&gt;Delete&lt;/span&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</code></pre>
+</div>
+<div class="code-window">
+<div class="window-head"><i></i><i></i><i></i><b>CSS</b></div>
+<pre><code><em>.gooey-btn</em> {
+  --button-color: var(--blue);
+  --button-light: var(--blue-light);
+}
+
+<em>.gooey-btn:hover .gooey-liquid::before</em> {
+  animation: liquid-pill .55s
+    cubic-bezier(.22, 1, .36, 1) forwards;
+}
+
+<em>.gooey-btn:hover .gooey-icon</em> {
+  transform: scale(1);
+}
+
+<em>@keyframes liquid-pill</em> {
+  0% { clip-path: inset(0 0 0 0 round 50px); }
+  100% { clip-path: inset(0 0 0 60px round 50px); }
+}</code></pre>
+</div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
